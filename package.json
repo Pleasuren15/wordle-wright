@@ -1,0 +1,23 @@
+{
+  "name": "wordle-wright",
+  "version": "1.0.0",
+  "description": "Wordlewright is an automated Wordle solver built with Playwright that plays the game exactly like a human would—through the browser",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pleasuren15/wordle-wright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Pleasuren15/wordle-wright/issues"
+  },
+  "homepage": "https://github.com/Pleasuren15/wordle-wright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1",
+    "@types/node": "^25.2.0"
+  }
+}
